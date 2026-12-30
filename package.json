@@ -17,14 +17,14 @@
     "@lobehub/icons-static-svg": "1.107.0",
     "@openrouter/ai-sdk-provider": "^3.1.0",
     "@supabase/ssr": "^0.12.7",
-    "@supabase/supabase-js": "^2.120.1",
+    "@supabase/supabase-js": "^2.121.0",
     "@twemoji/svg": "15.0.0",
     "@vercel/analytics": "^2.0.1",
-    "ai": "^7.1.8",
+    "ai": "^7.1.18",
     "emoji-picker-element": "1.30.2",
     "emoji-picker-element-data": "1.9.0",
     "gpt-tokenizer": "^4.1.2",
-    "next": "^16.5.2",
+    "next": "^16.5.3",
     "obscenity": "^0.4.6",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
@@ -36,9 +36,9 @@
     "@types/node": "^26.6.12",
     "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
-    "playwright": "^1.66.0",
-    "supabase": "3.6.0",
+    "playwright": "^1.66.1",
+    "supabase": "3.8.0",
     "tsx": "^4.23.16",
-    "typescript": "^7.0.2"
+    "typescript": "^7.1.2"
   }
 }
